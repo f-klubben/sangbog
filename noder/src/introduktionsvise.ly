@@ -1,4 +1,4 @@
-\version "2.26.0"
+\version "2.24.4"
 \language "norsk" %Nødvendig så vi kan bruge H som node.
 % Det bør nok nævnes at den reelle Højskolesangboge egentligt ikke gør det længere.
 % Men nu er sangen skrevet, så der er ikke meget at gøre ved det.
