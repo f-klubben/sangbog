@@ -55,6 +55,13 @@ $(FONTS_DIR)/.downloaded:
 	@touch $(FONTS_DIR)/.downloaded
 	@echo "Fonts ready."
 
+.PHONY: notes
+notes: $(patsubst noder/src/%.ly,noder/%.svg,$(wildcard noder/src/*.ly))
+
+noder/%.svg: noder/src/%.ly
+	@lilypond --svg -dcrop='#t' -dno-point-and-click -o noder/$* $<
+
+
 # ====================== 
 # IMAGE CONVERSION RULES 
 # ====================== 
@@ -93,7 +100,7 @@ $(PDF_DIR)/%.pdf: $(INPUT_DIR)/%.eps | $(PDF_DIR)
 # =====================
 
 .PHONY: kontinuertpdf
-kontinuertpdf: fonts png
+kontinuertpdf: fonts png notes
 	@echo "Compiling main.typ (kontinuert mode)"
 	@mkdir -p $(OUTPUT_DIR)
 	@typst c --font-path $(FONTS_DIR) --ignore-system-fonts main.typ $(OUTPUT_DIR)/sangbog.pdf

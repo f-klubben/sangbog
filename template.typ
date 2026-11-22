@@ -308,7 +308,7 @@
 }
 
 // Song function - main container for songs
-#let sang(title, subtext: none, cols: 1, subtext-indent: 4em, body) = {
+#let sang(title, subtext: none, noder: none, cols: 1, subtext-indent: 4em, body) = {
     // Initialize verse counter to 0 (zero-indexed)
     counter("verse").update(0)
     
@@ -350,6 +350,11 @@
                 hide(place[#heading(level: 1, numbering: none, outlined: true)[#title]])
             })
             v(0.25em)
+
+            if noder != none {
+              align(center, image("//noder/"+noder+".cropped.svg"))
+              v(0.25em)
+            }
             
             // Add left padding to align with song title
             if cols > 1 {

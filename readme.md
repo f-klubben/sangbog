@@ -6,8 +6,9 @@ A continuation of the old [LaTeX sangbog](https://github.com/f-klubben/originals
 
 - typst 0.14.2
 - ImageMagick
+- LilyPond
 - Typst
-- pyhton 3
+- python 3
 - curl + unzip (for font downloading)
 
 ## Building from source
@@ -21,10 +22,10 @@ git clone https://github.com/f-klubben/ftsangbog.git
 2. Install prerequisites
 ```bash
 #Debian
-sudo apt install typst imagemagick curl unzip python3
+sudo apt install typst imagemagick curl unzip python3 lilypond
 
 #Arch
-sudo pacman -S typst imagemagick curl unzip python ghostscript
+sudo pacman -S typst imagemagick curl unzip python ghostscript lilypond
 ``` 
 4. Build the sangbog make `kontinuertpdf` for non-booklet (continuous) format, `make bookletpdf` for booklet format. (Fonts downlaod automatically).
 
