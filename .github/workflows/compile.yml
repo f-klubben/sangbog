@@ -35,7 +35,7 @@ jobs:
             - name: Install prerequisites
               run: |
                 sudo apt update
-                sudo apt install -y imagemagick curl unzip
+                sudo apt install -y imagemagick curl unzip lilypond
             
             - name: Checkout repository
               uses: actions/checkout@v4
