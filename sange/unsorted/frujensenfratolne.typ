@@ -1,6 +1,6 @@
 #import "//template.typ": *
 
-#sang("Fru Jensen fra Tolne", subtext: "Kendt fra De Gyldne Løver - Mel: Trad.", cols: 1)[
+#sang("Fru Jensen fra Tolne", subtext: "Kendt fra De Gyldne Løver - Mel: Trad.", cols: 1, noder: "frujensenfratolne")[
   #vers[
     Fru Jensen fra Tolne havde ikke råd \
     men alligevel skulle hendes dreng dog lære noget. \

@@ -1,6 +1,6 @@
 #import "//template.typ": *
 
-#sang("Vendelboens festsang", subtext: "Mel: Jyden han er stærk og sej", cols: 2)[
+#sang("Vendelboens festsang", subtext: "Mel: Jyden han er stærk og sej", cols: 2, noder: "vendelboensfestsang")[
   #vers[
     Wi er bøjen te fest i da \
     det er noe vi lier ... ja \

@@ -8,3 +8,4 @@ songs.json
 .venv/
 noder/*
 !noder/src
+*.midi
