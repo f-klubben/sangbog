@@ -2,7 +2,7 @@
 
 // Hans H: "Et sidste farvel” er skrevet af mig under en kandidatfest. AUC var navnet på AAU, før verden gik af lave.
 
-#sang("Et sidste farvel", subtext: "Hans Hüttel - Mel: Hvor smiler fager den danske kyst", cols: 2)[
+#sang("Et sidste farvel", subtext: "Hans Hüttel - Mel: Hvor smiler fager den danske kyst", cols: 2, noder: "etsidstefarvel")[
   
   #vers[
     Her skal der lyde et højt #sc[HURRA] \
