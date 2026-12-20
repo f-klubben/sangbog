@@ -1,6 +1,7 @@
 \version "2.24.4"
 
-% Der findes en sang med samme melodi, "Fru Jensens Søn"
+% Melodien er originalt fra den irske "Mrs. McGrath", fra den 19. århundrede.
+% De Gyldne Løver har endnu en sang med samme melodi, "Fru Jensens Søn".
 % Dens noder findes i Vrå Bibliotek eller Sebastians DMs med Vincent
 % Der er dog nogle små forskelle, hovedsageligt pga den ændrede tekst.
 % Kilden for disse forskelle er denne:
